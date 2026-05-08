@@ -1,0 +1,19 @@
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:             Q('Y浓度达标')   No. Observations:                 1082
+Model:                            GLM   Df Residuals:                     1078
+Model Family:                Binomial   Df Model:                            3
+Link Function:                  Logit   Scale:                          1.0000
+Method:                          IRLS   Log-Likelihood:                -414.90
+Date:                Thu, 07 May 2026   Deviance:                       829.81
+Time:                        09:11:25   Pearson chi2:                 1.10e+03
+No. Iterations:                     5   Pseudo R-squ. (CS):            0.02074
+Covariance Type:            nonrobust                                         
+=====================================================================================
+                        coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------
+Intercept             1.9278      0.094     20.550      0.000       1.744       2.112
+Q('孕周数_zscore')       0.1734      0.095      1.834      0.067      -0.012       0.359
+Q('孕妇BMI_zscore')    -0.3620      0.085     -4.260      0.000      -0.529      -0.195
+Q('年龄_zscore')       -0.1648      0.087     -1.890      0.059      -0.336       0.006
+=====================================================================================
